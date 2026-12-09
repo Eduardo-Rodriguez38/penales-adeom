@@ -1,0 +1,16 @@
+{
+  "name": "Penales Charrúas · Campeonato ADEOM",
+  "short_name": "Penales ADEOM",
+  "description": "Juego de penales del Campeonato de Fútbol ADEOM",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f3d24",
+  "theme_color": "#0f3d24",
+  "lang": "es",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
